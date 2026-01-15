@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoRed Girardot | Asociación Ambiental</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Lora:ital,wght@0,400;0,700;1,400&display=swap');
+        
+        body {
+            font-family: 'Outfit', sans-serif;
+            scroll-behavior: smooth;
+        }
+        h1, h2, h3, .font-brand {
+            font-family: 'Lora', serif;
+        }
+        .bg-ecored-green {
+            background-color: #1a5d1a;
+        }
+        .text-ecored-green {
+            color: #1a5d1a;
+        }
+        .bg-ecored-light {
+            background-color: #f7fdf7;
+        }
+        .hero-pattern {
+            background-color: #1a5d1a;
+            background-image: url("https://www.transparenttextures.com/patterns/leaf.png");
+        }
+        .accent-border {
+            border-bottom: 4px solid #f9d949;
+        }
+    </style>
+</head>
+<body class="bg-white text-slate-800">
+
+    <!-- Navegación -->
+    <nav class="fixed w-full z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-emerald-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20 items-center">
+                <div class="flex-shrink-0 flex items-center">
+                    <span class="text-2xl font-extrabold text-ecored-green flex items-center gap-2">
+                        <i class="fas fa-leaf"></i>
+                        ECORED <span class="text-blue-500">GIRARDOT</span>
+                    </span>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center font-semibold">
+                    <a href="#inicio" class="text-slate-600 hover:text-ecored-green transition">Inicio</a>
+                    <a href="#proyectos" class="text-slate-600 hover:text-ecored-green transition">Proyectos</a>
+                    <a href="#servicios" class="text-slate-600 hover:text-ecored-green transition">Servicios</a>
+                    <a href="#unirse" class="px-6 py-2 bg-ecored-green text-white rounded-full hover:bg-emerald-800 transition shadow-md font-bold uppercase text-xs tracking-widest">Unirse ahora</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-32 pb-20 px-4 hero-pattern text-white relative overflow-hidden">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row items-center relative z-10">
+            <div class="md:w-1/2 mb-12 md:mb-0">
+                <span class="inline-block px-4 py-1 rounded-full bg-yellow-400 text-ecored-green font-bold text-xs mb-6 uppercase tracking-widest">
+                    Compromiso con el Alto Magdalena
+                </span>
+                <h1 class="text-4xl md:text-6xl font-bold leading-tight mb-6">
+                    Protegiendo el <span class="text-emerald-300">corazón verde</span> de Girardot.
+                </h1>
+                <p class="text-xl text-emerald-50 mb-10 leading-relaxed max-w-lg">
+                    Lideramos la transformación ambiental a través del reciclaje responsable, la reforestación y la educación para un futuro sostenible.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#proyectos" class="px-8 py-4 bg-yellow-400 text-ecored-green rounded-full font-bold hover:scale-105 transition shadow-xl flex items-center gap-2">
+                        Ver Proyectos <i class="fas fa-arrow-right"></i>
+                    </a>
+                    <a href="#unirse" class="px-8 py-4 border-2 border-white text-white rounded-full font-bold hover:bg-white hover:text-ecored-green transition">
+                        Ser Voluntario
+                    </a>
+                </div>
+            </div>
+            <div class="md:w-1/2 flex justify-center">
+                <div class="relative w-full max-w-md">
+                    <img src="https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?auto=format&fit=crop&q=80&w=800" 
+                         alt="Río y vegetación" 
+                         class="rounded-[3rem] shadow-2xl border-4 border-emerald-400/30">
+                    <div class="absolute -bottom-6 -right-6 bg-white p-6 rounded-2xl shadow-xl hidden md:block">
+                        <div class="flex items-center gap-4">
+                            <div class="bg-blue-100 p-3 rounded-full text-blue-600">
+                                <i class="fas fa-tint text-2xl"></i>
+                            </div>
+                            <div>
+                                <p class="text-ecored-green font-bold text-xl">Río Magdalena</p>
+                                <p class="text-slate-500 text-xs font-semibold">Nuestra prioridad de conservación</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Estadísticas -->
+    <section class="py-12 bg-emerald-50 border-b border-emerald-100">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+            <div>
+                <p class="text-3xl font-extrabold text-ecored-green">15tn</p>
+                <p class="text-slate-500 text-sm">Residuos Reciclados</p>
+            </div>
+            <div>
+                <p class="text-3xl font-extrabold text-ecored-green">1200</p>
+                <p class="text-slate-500 text-sm">Árboles Plantados</p>
+            </div>
+            <div>
+                <p class="text-3xl font-extrabold text-ecored-green">50+</p>
+                <p class="text-slate-500 text-sm">Empresas Aliadas</p>
+            </div>
+            <div>
+                <p class="text-3xl font-extrabold text-ecored-green">3000</p>
+                <p class="text-slate-500 text-sm">Estudiantes Educados</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Servicios y Acciones -->
+    <section id="servicios" class="py-24">
+        <div class="max-w-7xl mx-auto px-4 text-center mb-16">
+            <h2 class="text-4xl font-bold text-slate-800 mb-4">Servicios Ambientales</h2>
+            <div class="w-24 h-1.5 bg-yellow-400 mx-auto rounded-full"></div>
+            <p class="mt-6 text-slate-500 max-w-2xl mx-auto">Ofrecemos soluciones integrales para hogares, empresas y entidades públicas que buscan reducir su impacto ambiental.</p>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Servicio 1 -->
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-emerald-50 hover:shadow-2xl hover:-translate-y-2 transition duration-300 group">
+                <div class="w-16 h-16 bg-blue-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-blue-500 transition">
+                    <i class="fas fa-recycle text-2xl text-blue-500 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Gestión de Residuos</h3>
+                <p class="text-slate-500 mb-4">Rutas de recolección selectiva para plásticos, papel, cartón y vidrio en Girardot y alrededores.</p>
+                <a href="#" class="text-blue-500 font-bold text-sm flex items-center gap-1 group-hover:underline">Saber más <i class="fas fa-chevron-right text-xs"></i></a>
+            </div>
+            <!-- Servicio 2 -->
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-emerald-50 hover:shadow-2xl hover:-translate-y-2 transition duration-300 group">
+                <div class="w-16 h-16 bg-emerald-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-ecored-green transition">
+                    <i class="fas fa-seedling text-2xl text-ecored-green group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Educación Ambiental</h3>
+                <p class="text-slate-500 mb-4">Talleres pedagógicos para colegios y juntas de acción comunal sobre el cuidado del ecosistema local.</p>
+                <a href="#" class="text-ecored-green font-bold text-sm flex items-center gap-1 group-hover:underline">Saber más <i class="fas fa-chevron-right text-xs"></i></a>
+            </div>
+            <!-- Servicio 3 -->
+            <div class="bg-white p-10 rounded-3xl shadow-sm border border-emerald-50 hover:shadow-2xl hover:-translate-y-2 transition duration-300 group">
+                <div class="w-16 h-16 bg-yellow-50 rounded-2xl flex items-center justify-center mb-6 group-hover:bg-yellow-400 transition">
+                    <i class="fas fa-tree text-2xl text-yellow-500 group-hover:text-white"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-3">Reforestación</h3>
+                <p class="text-slate-500 mb-4">Campañas de siembra de especies nativas para proteger las cuencas hídricas del Alto Magdalena.</p>
+                <a href="#" class="text-yellow-600 font-bold text-sm flex items-center gap-1 group-hover:underline">Saber más <i class="fas fa-chevron-right text-xs"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Unirse / Contacto -->
+    <section id="unirse" class="py-24 bg-ecored-light">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="bg-white rounded-[4rem] shadow-2xl overflow-hidden flex flex-col lg:flex-row">
+                <div class="lg:w-1/3 bg-ecored-green p-12 text-white">
+                    <h2 class="text-3xl font-bold mb-6">Sé parte del cambio</h2>
+                    <p class="text-emerald-100 mb-10 leading-relaxed">Únete como voluntario, aliado corporativo o solicita nuestros servicios de gestión ambiental.</p>
+                    
+                    <div class="space-y-6">
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-map-marker-alt text-yellow-400"></i>
+                            <span>Girardot, Cundinamarca</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fas fa-envelope text-yellow-400"></i>
+                            <span>contacto@ecoredgirardot.org</span>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <i class="fab fa-whatsapp text-yellow-400"></i>
+                            <span>+57 321 000 0000</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-2/3 p-12">
+                    <form id="ecoForm" class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Nombre o Razón Social</label>
+                            <input type="text" class="w-full p-4 bg-slate-50 rounded-2xl border-none ring-1 ring-slate-200 focus:ring-2 focus:ring-ecored-green outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Correo Electrónico</label>
+                            <input type="email" class="w-full p-4 bg-slate-50 rounded-2xl border-none ring-1 ring-slate-200 focus:ring-2 focus:ring-ecored-green outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Tipo de Interés</label>
+                            <select class="w-full p-4 bg-slate-50 rounded-2xl border-none ring-1 ring-slate-200 focus:ring-2 focus:ring-ecored-green outline-none">
+                                <option>Recolección Residencial</option>
+                                <option>Plan Empresarial</option>
+                                <option>Voluntariado</option>
+                                <option>Donación de Árboles</option>
+                            </select>
+                        </div>
+                        <div class="md:col-span-2">
+                            <label class="block text-sm font-bold text-slate-700 mb-2">Mensaje</label>
+                            <textarea rows="4" class="w-full p-4 bg-slate-50 rounded-2xl border-none ring-1 ring-slate-200 focus:ring-2 focus:ring-ecored-green outline-none" placeholder="Cuéntanos cómo podemos trabajar juntos..."></textarea>
+                        </div>
+                        <div class="md:col-span-2">
+                            <button type="submit" class="w-full bg-ecored-green text-white py-4 rounded-full font-bold shadow-lg hover:bg-emerald-800 transition transform hover:scale-[1.02]">
+                                ENVIAR MENSAJE AMBIENTAL
+                            </button>
+                        </div>
+                    </form>
+                    <div id="ecoSuccess" class="hidden text-center py-12">
+                        <div class="w-20 h-20 bg-emerald-100 rounded-full flex items-center justify-center mx-auto mb-6">
+                            <i class="fas fa-check text-3xl text-ecored-green"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-slate-800">¡Mensaje Recibido!</h3>
+                        <p class="text-slate-500">Gracias por tu compromiso con el medio ambiente de Girardot.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-16 bg-slate-900 text-slate-400">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-12 text-center md:text-left">
+            <div>
+                <span class="text-2xl font-extrabold text-white flex items-center justify-center md:justify-start gap-2 mb-6">
+                    <i class="fas fa-leaf text-ecored-green"></i> ECORED
+                </span>
+                <p class="text-sm">Asociación Ambiental dedicada a la preservación del ecosistema en la provincia del Alto Magdalena, Girardot, Cundinamarca.</p>
+            </div>
+            <div class="flex flex-col space-y-4">
+                <h5 class="text-white font-bold uppercase tracking-widest text-xs">Explorar</h5>
+                <a href="#inicio" class="hover:text-white transition">Inicio</a>
+                <a href="#proyectos" class="hover:text-white transition">Nuestros Proyectos</a>
+                <a href="#servicios" class="hover:text-white transition">Servicios Ambientales</a>
+            </div>
+            <div>
+                <h5 class="text-white font-bold uppercase tracking-widest text-xs mb-6">Redes Sociales</h5>
+                <div class="flex justify-center md:justify-start space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-ecored-green hover:text-white transition"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-ecored-green hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-lg bg-slate-800 flex items-center justify-center hover:bg-ecored-green hover:text-white transition"><i class="fab fa-twitter"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="max-w-7xl mx-auto px-4 mt-16 pt-8 border-t border-slate-800 text-center text-xs">
+            <p>© 2024 Asociación Ambiental EcoRed Girardot. Trabajando por un Girardot más limpio.</p>
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('ecoForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            this.classList.add('hidden');
+            document.getElementById('ecoSuccess').classList.remove('hidden');
+        });
+    </script>
+</body>
+</html>
